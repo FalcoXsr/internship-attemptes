@@ -1,0 +1,41 @@
+body{
+    background-color:bisque ;
+}
+h1{
+    color: rgb(33, 96, 13);
+    text-decoration: underline;
+    text-align: center;
+}
+h2{ text-decoration: underline;
+    text-align: center;
+    color: rgb(33, 96, 13);
+
+}
+.y{ background-color: rgb(248, 224, 150);
+     border-style: groove; 
+     border-color: brown; 
+     border-width: 0.3cm;
+     height:50vh;
+     width: 50%;
+     margin-left: auto;
+     margin-right: auto;
+     padding: 1cm;
+}
+.b{ background-color: rgb(248, 224, 150);
+     border-style: groove; 
+     border-color: rgb(109, 29, 29); 
+     border-width: 0.3cm;
+     height:20vh;
+     width: 50%;
+     margin-left: auto; margin-right: auto;
+     padding: 1cm;
+}
+p{
+    font-family: monospace; color: blueviolet; font-size: large; font-weight: bold;
+}
+ul{
+    font-family: monospace; 
+    color: blueviolet; 
+    display: table; margin-left: auto; margin-right: auto;
+    font-size: large; font-weight: bold;
+}
